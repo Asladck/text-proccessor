@@ -1,0 +1,28 @@
+this is a apple and a house.
+ff (hex) 1010 (bin)
+
+hello (up) WORLD (low) GOLANG (cap)
+
+one two three four five (up, 3)
+SIX SEVEN EIGHT NINE TEN LOL (low, 5)
+alpha beta gamma delta epsilon (cap, 5)
+
+this , is . weird ! spacing ? test ; case :
+
+wait ... what !? really ?
+
+he said ' hello world         ' and then left .
+
+this is a orange and a banana
+this is a honest man and a university
+
+mix of commands ff (hex) and 111 (bin) in one line
+
+edge (up, 10)
+(cap)
+(bin)
+(hex)
+
+multiple (up) (low) (cap) commands
+
+xyz (hex)
